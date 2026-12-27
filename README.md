@@ -1,121 +1,191 @@
 <div dir="rtl">
 
-# 📦 מרכז ההורדות הרשמי | shhgabay
+# 🚀 מאגר ההורדות המרכזי | שחר גבאי
 
-ברוכים הבאים למאגר ההורדות המרכזי של הפרויקטים, המשחקים, התוכנות והאפליקציות של **שחר גבאי**.  
-כל הקבצים כאן ארוזים להרצה עצמאית (Standalone) ללא צורך בהתקנה מורכבת.
+ברוכים הבאים למאגר ההורדות הרשמי שלי. כאן תוכלו למצוא את כל התוכנות, הכלים והמשחקים שפיתחתי, בגרסאותיהם העדכניות ביותר והמוכנות להרצה ישירה ב-Windows (ללא צורך בהתקנה).
 
----
-
-## 🎮 משחקים (Games)
-
-| שם המשחק | גרסה / פלטפורמה | תיאור | הורדה ישירה |
-| :--- | :---: | :--- | :---: |
-| **טורבו משפחתי (Family Turbo)** | `v2.0.1` · Windows | משחק מרוצי קארטינג בעברית מלאה עם 17 מסלולים מעוצבים (כולל גות'האם וקריפטון), תמיכה בשלטי Xbox, מסך מפוצל לשחקנים מרובים וקיצורי דרך סודיים. | [⬇️ הורדת FamilyTurbo_V2.0.1.exe](https://github.com/shhgabay/Downloads/releases/download/FamilyTurbo_V2.0.1/FamilyTurbo_V2.0.1.exe) |
-| **ChronoAscent** | `v1.3` · Windows | משחק פלטפורמה אנכי מהיר בהשראת Icy Tower עם וו תפיסה (Grappling Hook), זינוק באוויר, דמויות ועיצובים לבחירה וטבלת שיאים. | [⬇️ הורדת ChronoAscent.exe](https://github.com/shhgabay/Downloads/releases/download/ChronoAscent_V1.3/ChronoAscent.exe) |
-| **Cube Rush** | `v1.0.0` · Windows | משחק ארקייד תלת-ממדי מהיר לתמרון והתחמקות ממכשולים. | [⬇️ הורדת Cube.Rush.exe](https://github.com/shhgabay/Downloads/releases/download/CubeRush_V1.0.0/Cube.Rush.exe) |
-| **Dreidel Dash** | `v1.0.0` · Windows | משחק ארקייד מהיר באווירת חנוכה עם סביבון, איסוף מטבעות והתחמקות ממכשולים. | [⬇️ הורדת DreidelDash.exe](https://github.com/shhgabay/Downloads/releases/download/DreidelDash_V1.0.0/DreidelDash.exe) |
-| **Gotham Blocks** | `v1.0.2` · Windows | משחק טטריס קלאסי באווירת גות'האם (Gotham) עם שליטה מהירה, צבירת נקודות ושלבים מאתגרים. | [⬇️ הורדת GothamBlocks.exe](https://github.com/shhgabay/Downloads/releases/download/GothamBlocks_V1.0.2/GothamBlocks.exe) |
-| **Grid Breaker** | `v2.0.0` · Windows | משחק ארקייד לכיבוש שטחים עם חלליות לבחירה, שלבים מאתגרים וטבלאות שיאים. | [⬇️ הורדת GridBreakerV2.exe](https://github.com/shhgabay/Downloads/releases/download/GridBreakerV2.0.0/GridBreakerV2.exe) |
-| **Neon Bloom 6** | `v1.0.2` · Windows | משחק ארקייד ניאון מהיר להצלת העיר: שתילת פרחים זוהרים, הצלת בניינים דועכים והתמודדות מול סופות אפלות. כולל שדרוגי קבע דרך כספת (Vault), מצב 2 שחקנים מקומי (Co-op), תמיכה בבקרי משחק (Gamepad), ערכות נושא (כולל גות'האם) וסנכרון ענן אופליין-פירסט. | [⬇️ הורדת NeonBloom6.exe](https://github.com/shhgabay/Downloads/releases/download/NeonBloom6_V1.0.2/NeonBloom6.exe) |
-| **Orcs Must Die True 3D Edition** | `v2.0` · Windows | משחק פעולה והגנה תלת-ממדי (Action / Tower Defense) לבלימת גלי אורקים באמצעות מלכודות וכלי נשק. | [⬇️ הורדת Orcs.Must.Die.True.3D.Edition.20.exe](https://github.com/shhgabay/Downloads/releases/download/Orcs.Must.Die.True.3D.Edition.2.0/Orcs.Must.Die.True.3D.Edition.20.exe) |
-| **Sudoku Offline** | `v1.0.0` · Windows | משחק סודוקו שולחני עצמאי הפועל ללא חיבור לאינטרנט, עם רמות קושי מגוונות, סימון אפשרויות ומערכת רמזים. | [⬇️ הורדת SudokuOffline.exe](https://github.com/shhgabay/Downloads/releases/download/SudokuOffline_V1.0.0/SudokuOffline.exe) |
-| **TowerMystery** | `v1.0` · Windows | משחק הרפתקאות ורומן חזותי סייברפאנקי (במנוע Ren'Py) בשתי מערכות סביב מגדל השעון של Veyros. עוקב אחר ליאור ומאיה בשלבים מגוונים, וכולל רקעי פרלקס בסגנון מנגה, 7 מיני-משחקים דינמיים (חידות צופן, אתגרי קצב והתחמקות ממכשולים), ניהול אנרגיית זמן וכוח צל, בחירות מוסריות שמשפיעות על הסיום והחלפת ערכות נושא (קובץ ארכיון לחילוץ והפעלה). | [⬇️ הורדת TowerMystery-1.0-win.zip](https://github.com/shhgabay/Downloads/releases/download/TowerMystery-1.0-win/TowerMystery-1.0-win.zip) |
-| **שליט הממדים (Shalit HaMimadim)** | `Win x64` | משחק הרפתקאות ופעולה קלאסי בגרסה עצמאית ל-Windows (קובץ ארכיון לחילוץ והפעלה). | [⬇️ הורדת ShalitHamimadim-win32-x64.7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim-win32-x64/ShalitHamimadim-win32-x64.7z) |
-| **שליט הממדים 2 (Shalit HaMimadim 2)** | `Win x64` | משחק ההמשך בסדרת ההרפתקאות והפעולה הקלאסית בגרסה עצמאית ל-Windows (קובץ ארכיון לחילוץ והפעלה). | [⬇️ הורדת ShalitHamimadim2-win32-x64.7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim2-win32-x64/ShalitHamimadim2-win32-x64.7z) |
-| **שליט הממדים 3 (Shalit HaMimadim 3)** | `Win x64` | החלק השלישי בסדרת ההרפתקאות והפעולה הקלאסית בגרסת הרצה עצמאית (EXE) ל-Windows. | [⬇️ הורדת ShalitHamimadim3.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim3/ShalitHamimadim3.exe) |
-| **שליט הממדים 4 (Shalit HaMimadim 4)** | `Win x64` | החלק הרביעי בסדרת ההרפתקאות בעולם תלת-ממדי עתידני עם רובוטים, כלב רובוט ומרוצי מכוניות (EXE עצמאי ל-Windows). | [⬇️ הורדת ShalitHamimadim4.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim4/ShalitHamimadim4.exe) |
-| **שליט הממדים 5 (Shalit HaMimadim 5)** | `v1.0.0` · Windows | החלק החמישי בסדרת ההרפתקאות והפעולה התלת-ממדית בגרסת הרצה עצמאית (EXE) ל-Windows. | [⬇️ הורדת ShalitHamimadim5.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim5_V1.0.0/ShalitHamimadim5.exe) |
-| **שליט הממדים 6 (Shalit HaMimadim 6)** | `v1.0.0` · Windows | החלק השישי בסדרת ההרפתקאות וחדרי הבריחה (אש וקרח) בגרסת הרצה עצמאית (EXE) ל-Windows. | [⬇️ הורדת ShalitHamimadim6.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim6_V1.0.0/ShalitHamimadim6.exe) |
+🌐 **[לעוד פרויקטים באתר הרשמי ShaharWorlds](https://shaharworlds.win)**
 
 ---
 
-## 🛠️ תוכנות, כלים ואפליקציות (Utilities, Tools & Apps)
+### 🛠️ כלי עזר ותוכנות למחשב (Windows - EXE)
 
-| שם הפרויקט | גרסה / פלטפורמה | תיאור | הורדה ישירה |
-| :--- | :---: | :--- | :---: |
-| **BatSort** | `v1.0.0` · Windows | כלי שולחני חכם למיון וארגון אוטומטי של קבצים ותיקיות, כולל אינטגרציה למגש המערכת (System Tray) וסנכרון ענן. | [⬇️ הורדת BatSort.exe](https://github.com/shhgabay/Downloads/releases/download/BatSort_V1.0.0/BatSort.exe) |
-| **ClipVault** | `v1.0.0` · Windows | מנהל היסטוריית לוח העתקות (Clipboard) שולחני לשמירה, חיפוש וסנכרון של קטעי טקסט ופריטים שהועתקו. | [⬇️ הורדת ClipVault.exe](https://github.com/shhgabay/Downloads/releases/download/ClipVault_V1.0.0/ClipVault.exe) |
-| **ClipVault Cutter** | `v1.0.0` · Windows | כלי שולחני מהיר לחיתוך וגזירה מדויקת של קטעים מתוך קובצי וידאו. | [⬇️ הורדת ClipVaultCutter.exe](https://github.com/shhgabay/Downloads/releases/download/ClipVaultCutter_V1.0.0/ClipVaultCutter.exe) |
-| **PDF Swiss Army Knife** | `v1.0.0` · Windows | כלי אופליין לניהול ועריכת קובצי PDF: איחוד, פיצול, דחיסה, זיהוי טקסט (OCR), ניהול סיסמאות והטמעת חתימת PNG. | [⬇️ הורדת PDF_Swiss_Army_Knife.exe](https://github.com/shhgabay/Downloads/releases/download/PDF_Swiss_Army_Knife_V1.0.0/PDF_Swiss_Army_Knife.exe) |
-| **PureCut Studio** | `v1.0.0` · Windows | כלי שולחני מהיר להסרת רקעים מתמונות בלחיצה אחת, כולל מטה קסם (Flood Fill), דוגם צבעים, יצירת קווי מתאר למדבקות ועיבוד אצווה (Batch) לתיקיות שלמות. | [⬇️ הורדת PureCutStudio.exe](https://github.com/shhgabay/Downloads/releases/download/PureCutStudio_V1.0.0/PureCutStudio.exe) |
-| **PyStudio** | `v1.0.0` · Windows | כלי לניהול סביבת Python ב-Windows 11: הוספת תפריט קליק ימני לקובצי `.py` והתקנה מרוכזת של חבילות `pip` בממשק גרפי. | [⬇️ הורדת PyStudio.exe](https://github.com/shhgabay/Downloads/releases/download/PyStudio_V1.0.0/PyStudio.exe) |
-| **Screen Snap & Extract** | `v1.0.0` · Windows | כלי מגש מערכת (System Tray) ללכידת מסך חופשית, זיהוי טקסט OCR (עברית, אנגלית וקוד), הקלטת אזור ל-MP4/GIF והצמדת חלונות מעל הכול. | [⬇️ הורדת ScreenSnapExtract.exe](https://github.com/shhgabay/Downloads/releases/download/ScreenSnap%26Extract_V1.0.0/ScreenSnapExtract.exe) |
-| **SentinelX Clippy** | `v1.0.2` · Windows | עוזר AI שולחני חכם ואינטראקטיבי ל-Windows עם כלים מובנים לפרודוקטיביות וסיוע מיידי על שולחן העבודה. | [⬇️ הורדת SentinelXClippy.exe](https://github.com/shhgabay/Downloads/releases/download/SentinelXClippy_V1.0.2/SentinelXClippy.exe) |
-| **SG File Convert** | `v1.0.0` · Windows | כלי עצמאי להמרה מהירה של קובצי מדיה, תמונות ומסמכים בין מגוון רחב של פורמטים. | [⬇️ הורדת SG.File.Convert.exe](https://github.com/shhgabay/Downloads/releases/download/SG.File.Convert_V1.0.0/SG.File.Convert.exe) |
-| **ShaharSuite** | `v1.0.0` · Windows | חבילת תוכנות ניידת (Portable) ומרכז הפעלה שולחני להתקנה שקטה וניהול קיצורי דרך עבור כל הכלים והמשחקים (קובץ ארכיון לחילוץ והפעלה). | [⬇️ הורדת ShaharSuite.7z](https://github.com/shhgabay/Downloads/releases/download/ShaharSuite_V1.0.0/ShaharSuite.7z) |
-| **Smart Folder Watchdog** | `v1.0.0` · Windows | כלי אופליין לניטור וארגון תיקיות ברקע: זיהוי קבצים כפולים (SHA-256), מיון אוטומטי לפי חוקים, ניקוי תיקיות ריקות ויומן ביטול פעולות (Undo). | [⬇️ הורדת SmartFolderWatchdog.exe](https://github.com/shhgabay/Downloads/releases/download/SmartFolderWatchdog_V1.0.0/SmartFolderWatchdog.exe) |
-| **Smart Profile Manager** | `v1.0.0` · Windows | כלי שולחני לניהול ומעבר מהיר בין פרופילים, תצורות וסביבות עבודה מותאמות אישית עם תמיכה בסנכרון ענן. | [⬇️ הורדת SmartProfileManager.exe](https://github.com/shhgabay/Downloads/releases/download/SmartProfileManager_V1.0.0/SmartProfileManager.exe) |
-| **The Cave** | `v1.0.0` · Android | אפליקציית Android ייעודית לשליחת פקודות, משימות ועדכונים מהירים ישירות לתוך סביבת העבודה ב-Notion. | [⬇️ הורדת TheCave.apk](https://github.com/shhgabay/Downloads/releases/download/TheCave_V1.0.0/TheCave.apk) |
-| **Universal Media Grabber** | `v1.0.0` · Windows | כלי עצמאי להורדת סרטוני וידאו (MP4), חילוץ אודיו (MP3/M4A), הורדת פלייליסטים וחילוץ כתוביות ותמלולים (SRT/TXT). | [⬇️ הורדת UniversalMediaGrabber.exe](https://github.com/shhgabay/Downloads/releases/download/UniversalMediaGrabber_V1.0.0/UniversalMediaGrabber.exe) |
-| **Web2EXE Studio** | `v1.0.0` · Windows | כלי לאריזת תיקיות אתרים מקומיות או כתובות URL חיות לתוך קובץ הרצה עצמאי (`.exe`) ל-Windows. | [⬇️ הורדת Web2EXE_Studio.exe](https://github.com/shhgabay/Downloads/releases/download/Web2EXE_Studio_V1.0.0/Web2EXE_Studio.exe) |
+* **🤖 Sentinel-X Clippy v2.2.0:** סוכן AI שולחני אינטראקטיבי (לצד **[גרסת Web PWA](https://sentinelx.shaharworlds.win)**) המבוסס על Groq API (מודלי Llama 3.3 70B ו-Llama 3.1 8B), Azure Speech וסנכרון Firebase Firestore. כולל דמויות תלת-ממדיות לבחירה (Cyber Agent ו-Tech Wizard), ארכיטקטורת תוספים מודולרית לטעינה חיה מ-GitHub ללא קימפול מחדש (כולל `sys_info.py` ו-`voice_control.py`), עבודה דרך מגש המערכת (System Tray), הדבקה בלחיצה ימנית ומערכת הישגים ונקודות ניסיון.
+  * 🔗 **[להורדה (EXE v2.2.0)](https://github.com/shhgabay/Downloads/releases/download/SentinelXClippy_V2.2.0/SentinelXClippy_V2.2.0.exe)**
+
+* **🎬 ClipVault Cutter:** כלי מקצועי לחיתוך, מיזוג ודחיסה של קובצי וידאו מבוסס FFmpeg ו-PySide6. כולל תמיכה מלאה ב-RTL, ניהול פריסטים (Presets) עם סנכרון ענן לעבודה רציפה ועיבוד מהיר ללא איבוד איכות.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ClipVaultCutter_V1.0.0/ClipVaultCutter.exe)**
+
+* **✨ PureCut Studio:** תוכנה להסרת רקע לבן מתמונות בעיבוד אצווה (Batch Processing) עם גרירת קבצים, תצוגה מקדימה ומנוע עיבוד מהיר לשמירה באיכות גבוהה.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/PureCut_V1.0.0/PureCut_Studio.exe)**
+
+* **🎯 Screen Snap & Extract:** כלי מהיר וממוקד ללכידת מסך וחילוץ תוכן (טקסט / צילומים) בקלות וביעילות, עם ממשק נוח ונקי לעבודה שוטפת.
+  * 🔗 **[להורדה (EXE v1.0.1)](https://github.com/shhgabay/Downloads/releases/download/ScreenSnapExtract_V1.0.1/ScreenSnapExtract.exe)**
+
+* **📋 ClipVault:** מנהל היסטוריית לוח העתקה (Clipboard Manager) מתקדם עם ממשק CustomTkinter כהה, תמיכה בעברית, שמירת פריטים מוצמדים וסנכרון ענן מאובטח.
+  * 🔗 **[להורדה (EXE v1.0.1)](https://github.com/shhgabay/Downloads/releases/download/ClipVault_V1.0.1/ClipVault.exe)**
+
+* **⚙️ Smart Profile Manager (SPM):** מנהל פרופילים ותצורות מערכת מתקדם ל-Windows המאפשר מעבר מהיר, גיבוי וארגון של הגדרות ועומסי עבודה בלחיצת כפתור.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SmartProfileManager_V1.0.0/SmartProfileManager.exe)**
+
+* **🦇 BatSort (סדרן הקבצים החכם):** כלי אוטומטי ומהיר למיון וארגון תיקיות וקבצים לפי סוגים, תאריכים וחוקים מותאמים אישית, בעיצוב גותי כהה ונוח לעבודה.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/BatSort_V1.0.0/BatSort.exe)**
+
+* **🧰 ShaharSuite:** חבילת כלים מאוחדת (All-in-One) למחשב המרכזת מספר כלי עזר שימושיים לניהול המערכת, קבצים ופרודוקטיביות בממשק אחד נוח ויעיל.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShaharSuite_V1.0.0/ShaharSuite.exe)**
+
+* **📥 Universal Media & Subtitles Grabber:** כלי חזק ויציב להורדת וידאו, אודיו (MP3) וכתוביות ממגוון רחב של פלטפורמות ואתרים, כולל תמיכה בתרגום ותמלול.
+  * 🔗 **[להורדה (EXE v1.4.2)](https://github.com/shhgabay/Downloads/releases/download/UniversalMediaGrabber_V1.4.2/UniversalMediaGrabber.exe)**
+
+* **🔄 SG File Convert:** ממיר קבצים מהיר ויעיל התומך במגוון רחב של פורמטים לתמונות, מסמכים ומדיה, בממשק נקי ונוח לעבודה ללא צורך בחיבור לאינטרנט.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SGFileConvert_V1.0.0/SG_File_Convert.exe)**
+
+* **👁️ Smart Folder Watchdog:** כלי אוטומציה למעקב חכם אחר תיקיות בזמן אמת – מבצע פעולות מיון, עיבוד, שינוי שמות והעברת קבצים באופן אוטומטי ברגע שקבצים חדשים נכנסים.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SmartFolderWatchdog_V1.0.0/SmartFolderWatchdog.exe)**
+
+* **📄 PDF Swiss Army Knife:** אולר שוויצרי מלא לניהול קובצי PDF: מיזוג, פיצול, סיבוב עמודים, חילוץ טקסט, דחיסה והמרת תמונות ל-PDF במהירות וביעילות.
+  * 🔗 **[להורדה (EXE v3.0.1)](https://github.com/shhgabay/Downloads/releases/download/PDFSwissArmyKnife_V3.0.1/PDF_Swiss_Army_Knife.exe)**
+
+* **🌐 Web2EXE Studio:** סביבת עבודה להמרה ואריזה של אתרים ואפליקציות Web (HTML/CSS/JS) לקובצי EXE עצמאיים ל-Windows בלחיצת כפתור.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/Web2EXEStudio_V1.0.0/Web2EXE_Studio.exe)**
 
 ---
 
-## 💡 הערות הפעלה
-* **הרצה ראשונה ב-Windows:** מכיוון שמדובר בקבצים עצמאיים חדשים, ייתכן ש-Windows Defender SmartScreen יציג התרעת אבטחה. במקרה כזה לחצו על **מידע נוסף (More info)** ואז על **הפעל בכל זאת (Run anyway)**.
-* **קובצי ארכיון (`.7z` / `.zip`):** יש לחלץ את תוכן התיקייה למחשב (באמצעות 7-Zip או מנהל הקבצים של Windows 11) ורק לאחר מכן להריץ את קובץ ההפעלה מתוכה.
-* **התקנת אפליקציות Android (`.apk`):** לאחר הורדת הקובץ למכשיר, יש לאשר בהגדרות המכשיר **התקנת אפליקציות ממקורות לא ידועים (Install unknown apps)** עבור הדפדפן או מנהל הקבצים שממנו נפתח הקובץ.
-* לעדכונים וגרסאות חדשות, מומלץ לחזור לעמוד זה.
+### 🎮 משחקים למחשב (Windows - EXE)
+
+* **🧱 Gotham Blocks v1.0.2:** גרסת דסקטופ עצמאית ואפלה למשחק הבלוקים הקלאסי (טטריס) בסגנון גותהאם, בנויה ב-PySide6 עם פקדים חלקים, מערכת שיאים ועיצוב ניאון-כהה.
+  * 🔗 **[להורדה (EXE v1.0.2)](https://github.com/shhgabay/Downloads/releases/download/GothamBlocks_V1.0.2/GothamBlocks.exe)**
+
+* **🔮 Neon Bloom 6 v1.0.2:** גרסת דסקטופ אופליין מהירה וצבעונית למשחק החשיבה והארקייד Neon Bloom 6, עם תמיכה בשלטי משחק (Joystick), קודים סודיים ועבודה מלאה ללא חיבור לאינטרנט.
+  * 🔗 **[להורדה (EXE v1.0.2)](https://github.com/shhgabay/Downloads/releases/download/NeonBloom6_V1.0.2/NeonBloom6.exe)**
+
+* **🗼 TowerMystery v1.0:** הרפתקת Ren'Py אינטראקטיבית לילדים הכוללת מעל 10 שלבים, מיני-משחקים, סצנות טיפוס הרים, מרוצי סוסים ומכוניות, דמויות בסגנון Prototype ו-Dark Knight, אפקטים קוליים ותמיכה במקלדת, עכבר ובקרי משחק (Joystick). *(קובץ ZIP – יש לחלץ לפני ההרצה).*
+  * 🔗 **[להורדה (ZIP v1.0)](https://github.com/shhgabay/Downloads/releases/download/TowerMystery-1.0-win/TowerMystery-1.0-win.zip)**
+
+* **🏎️ טורבו משפחתי (Family Turbo) v2.2.0:** משחק מרוצים משפחתי מהיר וצבעוני שפותח ב-Godot, כולל 9 דמויות משפחתיות ייחודיות עם סופר-כוחות (Super Powers), 17 שלבים ומסלולים מגוונים (כולל מנהרות תת-קרקעיות וקיצורי דרך סודיים), מצב מסך מפוצל לשני שחקנים (2P Split-Screen), אפשרות להוספת בוטים למרוץ, סנכרון שיאים לענן, ממשק RTL מותאם ותמיכה מלאה בבקרי Xbox.
+  * 🔗 **[להורדה (EXE v2.2.0)](https://github.com/shhgabay/Downloads/releases/download/FamilyTurbo_V2.2.0/FamilyTurbo_V2.2.0.exe)**
+
+* **🧗 ChronoAscent:** משחק ארקייד אנכי (Vertical Climber) קצבי וממכר בסגנון רטרו-קלאסי, המאתגר אתכם לטפס כמה שיותר גבוה תוך התחמקות ממכשולים ושבירת שיאים.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ChronoAscent_V1.0.0/ChronoAscent.exe)**
+
+* **⚡ שליט הממדים 6 - נקודת השבר (Shalit HaMemadim 6):** הפרק השישי והמותח בסדרת ההרפתקאות העברית ב-Godot – משלב חידות בסגנון חדר בריחה (מנעולי מספרים ורצפי צבעים) ומעל 10 שלבים ומשימות מגוונות.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim6_V1.0.0/ShalitHaMemadim6.exe)**
+
+* **⏳ שליט הממדים 5 - הסדק בזמן (Shalit HaMemadim 5):** החלק החמישי בסדרה העלילתית המתרחש ברחבי לוקיישנים מוכרים – עם מכניקות משופרות, אתגרים חדשים ושיאים מתועדים.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim5_V1.0.0/ShalitHaMemadim5.exe)**
+
+* **🌀 שליט הממדים 4 (Shalit HaMemadim 4):** המשחק הרביעי בסדרת ההרפתקאות של שליט הממדים, הכולל אתגרי פלטפורמה וחשיבה ומעברים מפתיעים בין ממדים.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim4_V1.0.0/ShalitHaMemadim4.exe)**
+
+* **🌌 שליט הממדים 3 (Shalit HaMemadim 3):** הפרק השלישי בסדרה המבוסס על קפיצות זמן בין עבר לעתיד, משימות עלילה והרפתקאות לכל המשפחה.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim3_V1.0.0/ShalitHaMemadim3.exe)**
+
+* **🔢 סודוקו אופליין (Sudoku):** גרסת דסקטופ עצמאית ונקייה למשחק הסודוקו הקלאסי, מותאמת במיוחד למשחק מהנה לילדים ולחברים ללא צורך בחיבור לרשת.
+  * 🔗 **[להורדה (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/Sudoku_V1.0.0/Sudoku.exe)**
+
+---
+
+### 📦 הערות וגרסאות קודמות
+
+* **💡 איך מפעילים?** לוחצים על הקישור, הקובץ יורד ישירות למחשב (`EXE` להרצה מיידית, או `ZIP` לחילוץ והרצה).
+* **🛡️ אבטחה:** במידה ו-Windows מציג הודעת אזהרה (SmartScreen) עבור תוכנה חדשה שלא נחתמה דיגיטלית, יש ללחוץ על **"מידע נוסף" (More info)** ולאחר מכן על **"הפעל בכל זאת" (Run anyway)**.
+* **📁 כספת העבר / גרסאות ישנות (Archive):** באפשרותכם לצפות בגרסאות קודמות (כולל גרסאות קודמות של **Sentinel-X Clippy**, **Gotham Blocks**, **Neon Bloom 6**, **Family Turbo**, **PDF Swiss Army Knife**, **ClipVault** ו-**Universal Media Grabber**) דרך **[עמוד ה-Releases המרכזי של המאגר](https://github.com/shhgabay/Downloads/releases)**.
 
 </div>
 
----
+<br>
 
-# 📦 Official Downloads Hub | shhgabay
+<div dir="ltr">
 
-Welcome to the central downloads repository for games, desktop utilities, and mobile apps developed by **Shahar Gabay**.  
-All releases are packaged as standalone builds ready to run out of the box.
+# 🚀 Central Downloads Repository | Shahar Gabay
 
----
+Welcome to my official central downloads hub. Here you can find standalone, ready-to-run Windows releases of my desktop utilities, developer tools, and games (no installation required).
 
-## 🎮 Games
-
-| Game | Version / Platform | Description | Direct Download |
-| :--- | :---: | :--- | :---: |
-| **Family Turbo (טורבו משפחתי)** | `v2.0.1` · Windows | Hebrew kart-racing game featuring 17 themed tracks (including Gotham and Krypton), Xbox controller support, split-screen multiplayer, and secret shortcuts. | [⬇️ Download FamilyTurbo_V2.0.1.exe](https://github.com/shhgabay/Downloads/releases/download/FamilyTurbo_V2.0.1/FamilyTurbo_V2.0.1.exe) |
-| **ChronoAscent** | `v1.3` · Windows | Fast-paced Icy Tower-inspired vertical platformer featuring grappling hooks, air-dash mechanics, selectable characters and themes, and leaderboards. | [⬇️ Download ChronoAscent.exe](https://github.com/shhgabay/Downloads/releases/download/ChronoAscent_V1.3/ChronoAscent.exe) |
-| **Cube Rush** | `v1.0.0` · Windows | Fast-paced 3D arcade runner and obstacle-dodging game. | [⬇️ Download Cube.Rush.exe](https://github.com/shhgabay/Downloads/releases/download/CubeRush_V1.0.0/Cube.Rush.exe) |
-| **Dreidel Dash** | `v1.0.0` · Windows | Fast-paced Hanukkah-themed arcade dash game featuring a spinning dreidel, coin collection, and obstacle dodging. | [⬇️ Download DreidelDash.exe](https://github.com/shhgabay/Downloads/releases/download/DreidelDash_V1.0.0/DreidelDash.exe) |
-| **Gotham Blocks** | `v1.0.2` · Windows | Classic Tetris-style block-stacking arcade game set in a dark Gotham atmosphere with fast controls and progressive difficulty. | [⬇️ Download GothamBlocks.exe](https://github.com/shhgabay/Downloads/releases/download/GothamBlocks_V1.0.2/GothamBlocks.exe) |
-| **Grid Breaker** | `v2.0.0` · Windows | Territory-claiming arcade game featuring selectable spaceships, challenging levels, and leaderboards. | [⬇️ Download GridBreakerV2.exe](https://github.com/shhgabay/Downloads/releases/download/GridBreakerV2.0.0/GridBreakerV2.exe) |
-| **Neon Bloom 6** | `v1.0.2` · Windows | Fast-paced neon-style arcade city-saver game: plant glowing flowers, rescue fading buildings, and defeat dark storms. Features permanent Vault meta-upgrades, local 2-player co-op, gamepad support, multiple themes (including Gotham), and offline-first cloud sync. | [⬇️ Download NeonBloom6.exe](https://github.com/shhgabay/Downloads/releases/download/NeonBloom6_V1.0.2/NeonBloom6.exe) |
-| **Orcs Must Die True 3D Edition** | `v2.0` · Windows | 3D action tower-defense game where you defend against waves of orcs using traps and weapons. | [⬇️ Download Orcs.Must.Die.True.3D.Edition.20.exe](https://github.com/shhgabay/Downloads/releases/download/Orcs.Must.Die.True.3D.Edition.2.0/Orcs.Must.Die.True.3D.Edition.20.exe) |
-| **Sudoku Offline** | `v1.0.0` · Windows | Standalone offline desktop Sudoku game featuring multiple difficulty levels, pencil marks, and built-in solving hints. | [⬇️ Download SudokuOffline.exe](https://github.com/shhgabay/Downloads/releases/download/SudokuOffline_V1.0.0/SudokuOffline.exe) |
-| **TowerMystery** | `v1.0` · Windows | Cyberpunk visual novel adventure built in Ren'Py featuring a two-act storyline centered on the Veyros clock tower. Follow Lior and Maya across varied stages with manga-style parallax backgrounds, 7 dynamic mini-games (cipher puzzles, rhythm challenges, and obstacle evasion), Time Energy and Shadow Power management, theme switching, and choice-driven endings (extract archive and run). | [⬇️ Download TowerMystery-1.0-win.zip](https://github.com/shhgabay/Downloads/releases/download/TowerMystery-1.0-win/TowerMystery-1.0-win.zip) |
-| **Shalit HaMimadim (שליט הממדים)** | `Win x64` | Classic Hebrew action-adventure game packaged as a standalone Windows build (extract archive and run). | [⬇️ Download ShalitHamimadim-win32-x64.7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim-win32-x64/ShalitHamimadim-win32-x64.7z) |
-| **Shalit HaMimadim 2 (שליט הממדים 2)** | `Win x64` | The sequel in the classic Hebrew action-adventure series packaged as a standalone Windows build (extract archive and run). | [⬇️ Download ShalitHamimadim2-win32-x64.7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim2-win32-x64/ShalitHamimadim2-win32-x64.7z) |
-| **Shalit HaMimadim 3 (שליט הממדים 3)** | `Win x64` | The third installment in the classic Hebrew action-adventure series packaged as a standalone Windows executable. | [⬇️ Download ShalitHamimadim3.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim3/ShalitHamimadim3.exe) |
-| **Shalit HaMimadim 4 (שליט הממדים 4)** | `Win x64` | The fourth installment in the adventure series, set in a 3D futuristic world with robots, a robot dog companion, and car racing (standalone Windows EXE). | [⬇️ Download ShalitHamimadim4.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim4/ShalitHamimadim4.exe) |
-| **Shalit HaMimadim 5 (שליט הממדים 5)** | `v1.0.0` · Windows | The fifth installment in the 3D action-adventure series packaged as a standalone Windows executable. | [⬇️ Download ShalitHamimadim5.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim5_V1.0.0/ShalitHamimadim5.exe) |
-| **Shalit HaMimadim 6 (שליט הממדים 6)** | `v1.0.0` · Windows | The sixth installment in the adventure and escape-room series (Fire & Ice) packaged as a standalone Windows executable. | [⬇️ Download ShalitHamimadim6.exe](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim6_V1.0.0/ShalitHamimadim6.exe) |
+🌐 **[Explore More Projects at ShaharWorlds](https://shaharworlds.win)**
 
 ---
 
-## 🛠️ Utilities, Tools & Apps
+### 🛠️ Desktop Utilities (Windows - EXE)
 
-| Project | Version / Platform | Description | Direct Download |
-| :--- | :---: | :--- | :---: |
-| **BatSort** | `v1.0.0` · Windows | Smart desktop utility for automatic file and folder sorting and organization, featuring System Tray integration and cloud sync. | [⬇️ Download BatSort.exe](https://github.com/shhgabay/Downloads/releases/download/BatSort_V1.0.0/BatSort.exe) |
-| **ClipVault** | `v1.0.0` · Windows | Desktop clipboard history manager for saving, searching, and syncing copied text snippets and items. | [⬇️ Download ClipVault.exe](https://github.com/shhgabay/Downloads/releases/download/ClipVault_V1.0.0/ClipVault.exe) |
-| **ClipVault Cutter** | `v1.0.0` · Windows | Fast desktop utility for trimming and cutting clips from video files. | [⬇️ Download ClipVaultCutter.exe](https://github.com/shhgabay/Downloads/releases/download/ClipVaultCutter_V1.0.0/ClipVaultCutter.exe) |
-| **PDF Swiss Army Knife** | `v1.0.0` · Windows | Offline PDF management toolkit supporting merging, splitting, compression, OCR text extraction, password protection, and PNG signature placement. | [⬇️ Download PDF_Swiss_Army_Knife.exe](https://github.com/shhgabay/Downloads/releases/download/PDF_Swiss_Army_Knife_V1.0.0/PDF_Swiss_Army_Knife.exe) |
-| **PureCut Studio** | `v1.0.0` · Windows | Fast desktop utility for one-click image background removal, featuring a Magic Wand (Flood Fill), color eyedropper, sticker outline generation, and batch folder processing. | [⬇️ Download PureCutStudio.exe](https://github.com/shhgabay/Downloads/releases/download/PureCutStudio_V1.0.0/PureCutStudio.exe) |
-| **PyStudio** | `v1.0.0` · Windows | Windows 11 Python environment utility adding a right-click context menu for `.py` files and a batch `pip` package installer GUI. | [⬇️ Download PyStudio.exe](https://github.com/shhgabay/Downloads/releases/download/PyStudio_V1.0.0/PyStudio.exe) |
-| **Screen Snap & Extract** | `v1.0.0` · Windows | System Tray utility for freeform screen snipping, Hebrew/English/code OCR, MP4/GIF region recording, and Always-on-Top screen pinning. | [⬇️ Download ScreenSnapExtract.exe](https://github.com/shhgabay/Downloads/releases/download/ScreenSnap%26Extract_V1.0.0/ScreenSnapExtract.exe) |
-| **SentinelX Clippy** | `v1.0.2` · Windows | Smart interactive AI desktop companion for Windows featuring modular productivity tools and instant assistance. | [⬇️ Download SentinelXClippy.exe](https://github.com/shhgabay/Downloads/releases/download/SentinelXClippy_V1.0.2/SentinelXClippy.exe) |
-| **SG File Convert** | `v1.0.0` · Windows | Standalone desktop utility for fast multi-format conversion of media, image, and document files. | [⬇️ Download SG.File.Convert.exe](https://github.com/shhgabay/Downloads/releases/download/SG.File.Convert_V1.0.0/SG.File.Convert.exe) |
-| **ShaharSuite** | `v1.0.0` · Windows | Portable desktop launcher and silent-install software suite for bundling and managing desktop shortcuts across all tools and games (extract archive and run). | [⬇️ Download ShaharSuite.7z](https://github.com/shhgabay/Downloads/releases/download/ShaharSuite_V1.0.0/ShaharSuite.7z) |
-| **Smart Folder Watchdog** | `v1.0.0` · Windows | Offline desktop utility for background folder monitoring, SHA-256 duplicate detection, rule-based auto-sorting, empty folder cleanup, and Undo logs. | [⬇️ Download SmartFolderWatchdog.exe](https://github.com/shhgabay/Downloads/releases/download/SmartFolderWatchdog_V1.0.0/SmartFolderWatchdog.exe) |
-| **Smart Profile Manager** | `v1.0.0` · Windows | Desktop utility for managing and quickly switching between custom user profiles, presets, and work environments with cloud sync. | [⬇️ Download SmartProfileManager.exe](https://github.com/shhgabay/Downloads/releases/download/SmartProfileManager_V1.0.0/SmartProfileManager.exe) |
-| **The Cave** | `v1.0.0` · Android | Dedicated Android app for sending quick commands, tasks, and updates directly to your Notion workspace. | [⬇️ Download TheCave.apk](https://github.com/shhgabay/Downloads/releases/download/TheCave_V1.0.0/TheCave.apk) |
-| **Universal Media Grabber** | `v1.0.0` · Windows | Standalone desktop utility for downloading MP4 videos, extracting MP3/M4A audio, grabbing playlists, and saving SRT/TXT transcripts. | [⬇️ Download UniversalMediaGrabber.exe](https://github.com/shhgabay/Downloads/releases/download/UniversalMediaGrabber_V1.0.0/UniversalMediaGrabber.exe) |
-| **Web2EXE Studio** | `v1.0.0` · Windows | Desktop utility for packaging local web folders or live URLs into standalone, offline-capable Windows `.exe` executables. | [⬇️ Download Web2EXE_Studio.exe](https://github.com/shhgabay/Downloads/releases/download/Web2EXE_Studio_V1.0.0/Web2EXE_Studio.exe) |
+* **🤖 Sentinel-X Clippy v2.2.0:** Interactive desktop AI agent (with a companion **[Web PWA](https://sentinelx.shaharworlds.win)**) powered by Groq API (Llama 3.3 70B & Llama 3.1 8B), Azure Speech API, and Firebase Firestore. Features switchable 3D avatars (Cyber Agent & Tech Wizard), a modular plugin architecture for live GitHub loading without recompiling (including `sys_info.py` and `voice_control.py`), system tray integration, right-click paste, and XP/achievement tracking.
+  * 🔗 **[Download (EXE v2.2.0)](https://github.com/shhgabay/Downloads/releases/download/SentinelXClippy_V2.2.0/SentinelXClippy_V2.2.0.exe)**
+
+* **🎬 ClipVault Cutter:** Professional video trimmer, merger, and compressor powered by FFmpeg and PySide6. Features full RTL layout support, cloud-synced presets, and high-speed lossless processing.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ClipVaultCutter_V1.0.0/ClipVaultCutter.exe)**
+
+* **✨ PureCut Studio:** Batch white-background removal tool with drag-and-drop support, instant previews, and high-quality output processing.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/PureCut_V1.0.0/PureCut_Studio.exe)**
+
+* **🎯 Screen Snap & Extract:** Lightweight utility for fast screen capture and instant content/text extraction with a clean workflow.
+  * 🔗 **[Download (EXE v1.0.1)](https://github.com/shhgabay/Downloads/releases/download/ScreenSnapExtract_V1.0.1/ScreenSnapExtract.exe)**
+
+* **📋 ClipVault:** Advanced clipboard history manager built with CustomTkinter, offering a dark UI, Hebrew support, pinned snippets, and secure cloud sync.
+  * 🔗 **[Download (EXE v1.0.1)](https://github.com/shhgabay/Downloads/releases/download/ClipVault_V1.0.1/ClipVault.exe)**
+
+* **⚙️ Smart Profile Manager (SPM):** Windows system profile and configuration manager allowing fast switching, backups, and workflow organization in one click.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SmartProfileManager_V1.0.0/SmartProfileManager.exe)**
+
+* **🦇 BatSort:** Automated file and folder organizer sorting files by type, date, and custom rules inside a sleek dark Gotham-inspired interface.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/BatSort_V1.0.0/BatSort.exe)**
+
+* **🧰 ShaharSuite:** All-in-one Windows desktop suite bundling multiple productivity, file management, and system utilities under one unified interface.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShaharSuite_V1.0.0/ShaharSuite.exe)**
+
+* **📥 Universal Media & Subtitles Grabber:** Robust media downloader for video, audio (MP3), and subtitles across multiple platforms, with built-in transcription/translation support.
+  * 🔗 **[Download (EXE v1.4.2)](https://github.com/shhgabay/Downloads/releases/download/UniversalMediaGrabber_V1.4.2/UniversalMediaGrabber.exe)**
+
+* **🔄 SG File Convert:** Fast offline file converter supporting a wide range of image, document, and media formats in a clean desktop UI.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SGFileConvert_V1.0.0/SG_File_Convert.exe)**
+
+* **👁️ Smart Folder Watchdog:** Real-time folder automation utility that watches directories and automatically sorts, processes, renames, or moves incoming files.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/SmartFolderWatchdog_V1.0.0/SmartFolderWatchdog.exe)**
+
+* **📄 PDF Swiss Army Knife:** Complete desktop PDF toolkit for merging, splitting, rotating pages, extracting text, compressing, and converting images to PDF.
+  * 🔗 **[Download (EXE v3.0.1)](https://github.com/shhgabay/Downloads/releases/download/PDFSwissArmyKnife_V3.0.1/PDF_Swiss_Army_Knife.exe)**
+
+* **🌐 Web2EXE Studio:** Desktop studio for converting and packaging web apps (HTML/CSS/JS) into standalone Windows executables with a single click.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/Web2EXEStudio_V1.0.0/Web2EXE_Studio.exe)**
 
 ---
 
-## 💡 Usage Notes
-* **First Launch on Windows:** Because these are newly compiled standalone executables, Windows Defender SmartScreen may display a standard warning prompt. Click **More info** and then **Run anyway** to launch.
-* **Archive Files (`.7z` / `.zip`):** Extract the archive contents to a folder on your PC (using 7-Zip or Windows 11 native extraction) before launching the executable inside.
-* **Android Apps (`.apk`):** After downloading the APK to your device, enable **Install unknown apps** for your browser or file manager when prompted by Android.
-* Bookmark this page for future releases and updates.
+### 🎮 Games (Windows - EXE)
+
+* **🧱 Gotham Blocks v1.0.2:** Standalone dark-themed Tetris game built with PySide6 featuring smooth controls, high-score tracking, and neon-dark Gotham styling.
+  * 🔗 **[Download (EXE v1.0.2)](https://github.com/shhgabay/Downloads/releases/download/GothamBlocks_V1.0.2/GothamBlocks.exe)**
+
+* **🔮 Neon Bloom 6 v1.0.2:** Fast-paced offline desktop edition of Neon Bloom 6 with joystick/gamepad support, secret cheats, and full offline playability.
+  * 🔗 **[Download (EXE v1.0.2)](https://github.com/shhgabay/Downloads/releases/download/NeonBloom6_V1.0.2/NeonBloom6.exe)**
+
+* **🗼 TowerMystery v1.0:** Interactive Ren'Py adventure for kids featuring 10+ stages, mini-games, mountain climbing, horse and car racing scenes, Prototype & Dark Knight-style characters, sound effects, and keyboard/mouse/joystick support. *(ZIP archive – extract before running).*
+  * 🔗 **[Download (ZIP v1.0)](https://github.com/shhgabay/Downloads/releases/download/TowerMystery-1.0-win/TowerMystery-1.0-win.zip)**
+
+* **🏎️ Family Turbo v2.2.0:** Fast-paced family kart-racing game built with Godot, featuring 9 unique family characters with special superpowers, 17 diverse stages and tracks (including underground tunnels and secret shortcuts), 2-player local split-screen mode, optional AI bots, cloud leaderboard sync, RTL-adapted UI, and full Xbox controller support.
+  * 🔗 **[Download (EXE v2.2.0)](https://github.com/shhgabay/Downloads/releases/download/FamilyTurbo_V2.2.0/FamilyTurbo_V2.2.0.exe)**
+
+* **🧗 ChronoAscent:** Fast-paced retro-style vertical climbing arcade game focused on dodging hazards and chasing high scores.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ChronoAscent_V1.0.0/ChronoAscent.exe)**
+
+* **⚡ Shalit HaMemadim 6:** The sixth installment in the Hebrew Godot adventure series featuring escape-room puzzles (number locks & color sequences) across 10+ unique stages.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim6_V1.0.0/ShalitHaMemadim6.exe)**
+
+* **⏳ Shalit HaMemadim 5:** The fifth chapter in the narrative quest series with upgraded gameplay mechanics, fresh challenges, and score tracking.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim5_V1.0.0/ShalitHaMemadim5.exe)**
+
+* **🌀 Shalit HaMemadim 4:** The fourth adventure installment combining platforming, puzzles, and cross-dimensional twists.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim4_V1.0.0/ShalitHaMemadim4.exe)**
+
+* **🌌 Shalit HaMemadim 3:** The third chapter focused on past/future time-jumping puzzles and family-friendly quests.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim3_V1.0.0/ShalitHaMemadim3.exe)**
+
+* **🔢 Sudoku (Offline):** Clean standalone offline Sudoku desktop game built for kids and friends with no internet connection required.
+  * 🔗 **[Download (EXE v1.0.0)](https://github.com/shhgabay/Downloads/releases/download/Sudoku_V1.0.0/Sudoku.exe)**
+
+---
+
+### 📦 Notes & Previous Releases
+
+* **💡 How to Run:** Click any download link above. `EXE` files run immediately; `ZIP` archives should be extracted first.
+* **🛡️ Security Notice:** If Windows SmartScreen warns about an unsigned new app, click **More info** and then **Run anyway**.
+* **📁 Archive / Older Versions:** Previous releases (including older builds of **Sentinel-X Clippy**, **Gotham Blocks**, **Neon Bloom 6**, **Family Turbo**, **PDF Swiss Army Knife**, **ClipVault**, and **Universal Media Grabber**) remain accessible via the **[Main Releases Page](https://github.com/shhgabay/Downloads/releases)**.
+
+</div>
