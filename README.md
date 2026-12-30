@@ -2,11 +2,11 @@
 
 # 🚀 מאגר ההורדות המרכזי | שחר גבאי
 
-ברוכים הבאים למאגר ההורדות הרשמי שלי. כאן תוכלו למצוא את כל התוכנות, הכלים והמשחקים שפיתחתי, בגרסאותיהם העדכניות ביותר והמוכנות להרצה ישירה ב-Windows (ללא צורך בהתקנה).
+ברוכים הבאים למאגר ההורדות הרשמי שלי. כאן תוכלו למצוא את כל התוכנות, הכלים, האפליקציות והמשחקים שפיתחתי, בגרסאותיהם העדכניות ביותר והמוכנות להרצה ישירה ב-Windows (ללא צורך בהתקנה) וכן אפליקציות לאנדרואיד (`APK`).
 
 🌐 **[לעוד פרויקטים באתר הרשמי ShaharWorlds](https://shaharworlds.win)**
 
----
+-----
 
 ### 🛠️ כלי עזר ותוכנות למחשב (Windows - EXE)
 
@@ -26,9 +26,17 @@
 | **📄 PDF Swiss Army Knife** | `v3.0.1` | אולר שוויצרי מלא לניהול קובצי PDF: מיזוג, פיצול, סיבוב עמודים, חילוץ טקסט, דחיסה והמרת תמונות ל-PDF במהירות וביעילות. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/PDFSwissArmyKnife_V3.0.1/PDF_Swiss_Army_Knife.exe)** |
 | **🌐 Web2EXE Studio** | `v1.0.0` | סביבת עבודה להמרה ואריזה של אתרים ואפליקציות Web (HTML/CSS/JS) לקובצי EXE עצמאיים ל-Windows בלחיצת כפתור. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/Web2EXEStudio_V1.0.0/Web2EXE_Studio.exe)** |
 
----
+-----
 
-### 🎮 משחקים למחשב (Windows - EXE)
+### 📱 אפליקציות לאנדרואיד (Android - APK)
+
+| שם האפליקציה | גרסה | תיאור | הורדה |
+| --- | :---: | --- | :---: |
+| **🦇 The Cave** | `v1.0.0` | אפליקציית אנדרואיד לניהול משימות ושליחת פקודות ועדכונים מהירים ישירות מול Notion באמצעות API. *(קובץ APK להתקנה באנדרואיד).* | 🔗 **[הורדת APK](https://github.com/shhgabay/Downloads/releases/download/TheCave_V1.0.0/TheCave.apk)** |
+
+-----
+
+### 🎮 משחקים למחשב (Windows - EXE / ZIP / 7z)
 
 | שם המשחק | גרסה | תיאור | הורדה |
 | --- | :---: | --- | :---: |
@@ -41,13 +49,15 @@
 | **⏳ שליט הממדים 5 - הסדק בזמן (Shalit HaMemadim 5)** | `v1.0.0` | החלק החמישי בסדרה העלילתית המתרחש ברחבי לוקיישנים מוכרים - עם מכניקות משופרות, אתגרים חדשים ושיאים מתועדים. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim5_V1.0.0/ShalitHaMemadim5.exe)** |
 | **🌀 שליט הממדים 4 (Shalit HaMemadim 4)** | `v1.0.0` | המשחק הרביעי בסדרת ההרפתקאות של שליט הממדים, הכולל אתגרי פלטפורמה וחשיבה ומעברים מפתיעים בין ממדים. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim4_V1.0.0/ShalitHaMemadim4.exe)** |
 | **🌌 שליט הממדים 3 (Shalit HaMemadim 3)** | `v1.0.0` | הפרק השלישי בסדרה המבוסס על קפיצות זמן בין עבר לעתיד, משימות עלילה והרפתקאות לכל המשפחה. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim3_V1.0.0/ShalitHaMemadim3.exe)** |
+| **🌠 שליט הממדים 2 (Shalit HaMemadim 2)** | `win32-x64` | הפרק השני בסדרת משחקי ההרפתקאות והפעולה של שליט הממדים בגרסה עצמאית למחשב (Windows 64-bit). *(ארכיון 7z - יש לחלץ באמצעות 7-Zip לפני ההרצה).* | 🔗 **[הורדת 7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim2-win32-x64/ShalitHamimadim2-win32-x64.7z)** |
+| **✨ שליט הממדים 1 (Shalit HaMemadim)** | `win32-x64` | המשחק הראשון בסדרת ההרפתקאות והפעולה של שליט הממדים בגרסה עצמאית למחשב (Windows 64-bit). *(ארכיון 7z - יש לחלץ באמצעות 7-Zip לפני ההרצה).* | 🔗 **[הורדת 7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim-win32-x64/ShalitHamimadim-win32-x64.7z)** |
 | **🔢 סודוקו אופליין (Sudoku)** | `v1.0.1` | גרסת דסקטופ עצמאית ונקייה למשחק הסודוקו הקלאסי, מותאמת במיוחד למשחק מהנה לילדים ולחברים ללא צורך בחיבור לרשת. | 🔗 **[הורדת EXE](https://github.com/shhgabay/Downloads/releases/download/SudokuOffline_V1.0.1/SudokuOffline_V1.0.0.exe)** |
 
----
+-----
 
 ### 📦 הערות וגרסאות קודמות
 
-- **💡 איך מפעילים?** לוחצים על הקישור, הקובץ יורד ישירות למחשב (`EXE` להרצה מיידית, או `ZIP` לחילוץ והרצה).
+- **💡 איך מפעילים?** לוחצים על הקישור והקובץ יורד ישירות: קובצי `EXE` להרצה מיידית ב-Windows, ארכיוני `ZIP` / `7z` לחילוץ (באמצעות סייר הקבצים או 7-Zip) לפני ההרצה, וקובצי `APK` להתקנה במכשיר אנדרואיד.
 - **🛡️ אבטחה:** במידה ו-Windows מציג הודעת אזהרה (SmartScreen) עבור תוכנה חדשה שלא נחתמה דיגיטלית, יש ללחוץ על **"מידע נוסף" (More info)** ולאחר מכן על **"הפעל בכל זאת" (Run anyway)**.
 - **📁 כספת העבר / גרסאות ישנות (Archive):** באפשרותכם לצפות בגרסאות קודמות (כולל גרסאות קודמות של **Sentinel-X Clippy**, **Gotham Blocks**, **Neon Bloom 6**, **Family Turbo**, **PDF Swiss Army Knife**, **ClipVault**, **Universal Media Grabber** ו-**סודוקו אופליין**) דרך **[עמוד ה-Releases המרכזי של המאגר](https://github.com/shhgabay/Downloads/releases)**.
 
@@ -59,11 +69,11 @@
 
 # 🚀 Central Downloads Repository | Shahar Gabay
 
-Welcome to my official central downloads hub. Here you can find standalone, ready-to-run Windows releases of my desktop utilities, developer tools, and games (no installation required).
+Welcome to my official central downloads hub. Here you can find standalone, ready-to-run Windows releases of my desktop utilities, developer tools, and games (no installation required), alongside Android apps (`APK`).
 
 🌐 **[Explore More Projects at ShaharWorlds](https://shaharworlds.win)**
 
----
+-----
 
 ### 🛠️ Desktop Utilities (Windows - EXE)
 
@@ -83,9 +93,17 @@ Welcome to my official central downloads hub. Here you can find standalone, read
 | **📄 PDF Swiss Army Knife** | `v3.0.1` | Complete desktop PDF toolkit for merging, splitting, rotating pages, extracting text, compressing, and converting images to PDF. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/PDFSwissArmyKnife_V3.0.1/PDF_Swiss_Army_Knife.exe)** |
 | **🌐 Web2EXE Studio** | `v1.0.0` | Desktop studio for converting and packaging web apps (HTML/CSS/JS) into standalone Windows executables with a single click. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/Web2EXEStudio_V1.0.0/Web2EXE_Studio.exe)** |
 
----
+-----
 
-### 🎮 Games (Windows - EXE)
+### 📱 Android Apps (APK)
+
+| App | Version | Description | Download |
+| --- | :---: | --- | :---: |
+| **🦇 The Cave** | `v1.0.0` | Android app for managing tasks and sending quick commands and updates directly to Notion via API. *(APK package for Android installation).* | 🔗 **[Download APK](https://github.com/shhgabay/Downloads/releases/download/TheCave_V1.0.0/TheCave.apk)** |
+
+-----
+
+### 🎮 Games (Windows - EXE / ZIP / 7z)
 
 | Game | Version | Description | Download |
 | --- | :---: | --- | :---: |
@@ -98,13 +116,15 @@ Welcome to my official central downloads hub. Here you can find standalone, read
 | **⏳ Shalit HaMemadim 5** | `v1.0.0` | The fifth chapter in the narrative quest series with upgraded gameplay mechanics, fresh challenges, and score tracking. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim5_V1.0.0/ShalitHaMemadim5.exe)** |
 | **🌀 Shalit HaMemadim 4** | `v1.0.0` | The fourth adventure installment combining platforming, puzzles, and cross-dimensional twists. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim4_V1.0.0/ShalitHaMemadim4.exe)** |
 | **🌌 Shalit HaMemadim 3** | `v1.0.0` | The third chapter focused on past/future time-jumping puzzles and family-friendly quests. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/ShalitHaMemadim3_V1.0.0/ShalitHaMemadim3.exe)** |
+| **🌠 Shalit HaMemadim 2** | `win32-x64` | The second installment in the Shalit HaMemadim action-adventure series as a standalone Windows 64-bit build. *(7z archive - extract with 7-Zip before running).* | 🔗 **[Download 7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim2-win32-x64/ShalitHamimadim2-win32-x64.7z)** |
+| **✨ Shalit HaMemadim 1** | `win32-x64` | The original first installment of the Shalit HaMemadim action-adventure series as a standalone Windows 64-bit build. *(7z archive - extract with 7-Zip before running).* | 🔗 **[Download 7z](https://github.com/shhgabay/Downloads/releases/download/ShalitHamimadim-win32-x64/ShalitHamimadim-win32-x64.7z)** |
 | **🔢 Sudoku (Offline)** | `v1.0.1` | Clean standalone offline Sudoku desktop game built for kids and friends with no internet connection required. | 🔗 **[Download EXE](https://github.com/shhgabay/Downloads/releases/download/SudokuOffline_V1.0.1/SudokuOffline_V1.0.0.exe)** |
 
----
+-----
 
 ### 📦 Notes & Previous Releases
 
-- **💡 How to Run:** Click any download link above. `EXE` files run immediately; `ZIP` archives should be extracted first.
+- **💡 How to Run:** Click any download link above. `EXE` files run immediately on Windows; `ZIP` and `7z` archives should be extracted first (e.g., via File Explorer or 7-Zip); `APK` files install on Android devices.
 - **🛡️ Security Notice:** If Windows SmartScreen warns about an unsigned new app, click **More info** and then **Run anyway**.
 - **📁 Archive / Older Versions:** Previous releases (including older builds of **Sentinel-X Clippy**, **Gotham Blocks**, **Neon Bloom 6**, **Family Turbo**, **PDF Swiss Army Knife**, **ClipVault**, **Universal Media Grabber**, and **Sudoku (Offline)**) remain accessible via the **[Main Releases Page](https://github.com/shhgabay/Downloads/releases)**.
 
